@@ -1,0 +1,35 @@
+{
+    "IDAMetadataDescriptorVersion": 1,
+    "plugin": {
+        "name": "hexrays_hlight",
+        "version": "1.0.0",
+        "entryPoint": "hexrays_hlight.py",
+        "description": "Highlight matching braces in Hex-Rays pseudocode and jump between them.",
+        "license": "MIT",
+        "idaVersions": ">=9.0",
+        "platforms": [
+            "windows-x86_64",
+            "linux-x86_64",
+            "macos-x86_64",
+            "macos-aarch64"
+        ],
+        "categories": [
+            "ui-ux-and-visualization"
+        ],
+        "keywords": [
+            "highlight",
+            "braces",
+            "pseudocode",
+            "hex-rays"
+        ],
+        "urls": {
+            "repository": "https://github.com/milankovo/hexrays_hlight"
+        },
+        "authors": [
+            {
+                "name": "Milankovo",
+                "email": "hexrays_hlight@noreply.github.com"
+            }
+        ]
+    }
+}
